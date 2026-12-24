@@ -16,11 +16,6 @@
 - 🌍 Next up: [flutter-property-search](https://github.com/k-karthick-raja/flutter-property-search), an Arabic/English property search app with full RTL support
 - 🐍 Learning Python, DSA and ML. My notes are in [learning-lab](https://github.com/k-karthick-raja/learning-lab)
 
-#### Apps I've worked on (Play Store)
-- **YONO SBI 2.0 (State Bank of India):** end-to-end overdraft against fixed and recurring deposits, including OD creation, partial payments, closure, limit increase and joint OD
-- **Shriram One:** led the two-wheeler loan module, with digital payments
-- **Jeevitam WorkFair:** native Android event app with push notifications, offline schedules and venue maps
-
 #### Tech
 `Flutter` `Dart` `MobX` `Cubit` `Clean Architecture` `Android (Java)` `Retrofit` `Firebase` `REST APIs` `Google Maps` `Unit testing` `Android Studio` `Burp Suite` `Python (learning)`
 
