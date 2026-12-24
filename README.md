@@ -2,13 +2,13 @@
 
 **Senior Mobile Developer** · Flutter & native Android · Chennai, India
 
-7+ years in Android and mobile: 5+ years building Flutter and native Android apps, plus 2+ years in Android app security. Today I build banking apps used by millions.
+7+ years in Android and mobile: 5+ years building Flutter and native Android apps, plus 2+ years in Android app security. Today I build banking apps at large scale.
 
 #### What I work on
-- 🏦 **Banking journeys:** overdraft against deposits, end to end, on an app with 100M+ downloads
+- 🏦 **Banking journeys:** end-to-end features in a large-scale banking app
 - 🛵 **Lending:** led a two-wheeler loan module, with a reusable API layer and digital payments
 - 🛡️ **App security:** reviewed Android apps on Google Play for spyware, toll fraud and maskware
-- 🧱 **Architecture:** Clean Architecture with MobX and Cubit, with unit tests on the business logic
+- 🧱 **Architecture:** Clean Architecture with Cubit, with unit tests on the business logic
 - 🤖 **Native roots:** started in native Android (Java), Flutter since 2022
 
 #### Right now
@@ -17,7 +17,7 @@
 - 🐍 Learning Python, DSA and ML. My notes are in [learning-lab](https://github.com/k-karthick-raja/learning-lab)
 
 #### Tech
-`Flutter` `Dart` `MobX` `Cubit` `Clean Architecture` `Android (Java)` `Retrofit` `Firebase` `REST APIs` `Google Maps` `Unit testing` `Android Studio` `Burp Suite` `Python (learning)`
+`Flutter` `Dart` `Cubit` `Clean Architecture` `Android (Java)` `Retrofit` `Firebase` `REST APIs` `Google Maps` `Unit testing` `Android Studio` `Burp Suite` `Python (learning)`
 
 #### Reach me
 [LinkedIn](https://www.linkedin.com/in/k-karthick-raja/)
