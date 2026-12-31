@@ -6,14 +6,13 @@
 
 #### What I work on
 - 🏦 **Banking journeys:** end-to-end features in a large-scale banking app
-- 🛵 **Lending:** led a two-wheeler loan module, with a reusable API layer and digital payments
+- 🛵 **Lending:** led a 4-member team on lending features, with a reusable API layer and digital payments
 - 🛡️ **App security:** reviewed Android apps on Google Play for spyware, toll fraud and maskware
 - 🧱 **Architecture:** Clean Architecture with Cubit, with unit tests on the business logic
 - 🤖 **Native roots:** started in native Android (Java), Flutter since 2022
 
 #### Right now
-- 🔨 Building [flutter-field-inspection](https://github.com/k-karthick-raja/flutter-field-inspection), an offline-first inspection app, in public
-- 🌍 Next up: [flutter-property-search](https://github.com/k-karthick-raja/flutter-property-search), an Arabic/English property search app with full RTL support
+- 🔨 Building [ai-finance-coach](https://github.com/k-karthick-raja/ai-finance-coach), a Flutter personal finance app on demo data, in public
 - 🐍 Learning Python, DSA and ML. My notes are in [learning-lab](https://github.com/k-karthick-raja/learning-lab)
 
 #### Tech
