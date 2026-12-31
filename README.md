@@ -2,10 +2,10 @@
 
 **Senior Mobile Developer** · Flutter & native Android · Chennai, India
 
-7+ years in Android and mobile: 5+ years building Flutter and native Android apps, plus 2+ years in Android app security. Today I build banking apps at large scale.
+6 years building Flutter and native Android apps, plus 2+ years in Android app security. Today I build banking apps.
 
 #### What I work on
-- 🏦 **Banking journeys:** end-to-end features in a large-scale banking app
+- 🏦 **Banking journeys:** end-to-end features in a banking app
 - 🛵 **Lending:** led a 4-member team on lending features, with a reusable API layer and digital payments
 - 🛡️ **App security:** reviewed Android apps on Google Play for spyware, toll fraud and maskware
 - 🧱 **Architecture:** Clean Architecture with Cubit, with unit tests on the business logic
